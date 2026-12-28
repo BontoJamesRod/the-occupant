@@ -23,9 +23,10 @@ Needs 64-bit Windows 10 or 11 and a graphics card that supports Vulkan. Every li
 | Look at something, continue the dialogue | E, Space or click |
 | Menu | Esc |
 
-![The hall, with two coats on the hooks](screenshots/hall.jpg)
+![Hanne Obrecht](screenshots/hanne.jpg)
+![A rainy window over the city](screenshots/window.jpg)
+![The mirror in the hall](screenshots/mirror.jpg)
 ![The kitchen](screenshots/kitchen.jpg)
-![The sitting room](screenshots/sitting.jpg)
 
 ## Credits
 
